@@ -33,3 +33,5 @@ df["outlier"] = (
     IsolationForest(contamination=0.04, random_state=42).fit_predict(z) == -1
 )
 plt.scatter(*z[:, :2].T, c=df.outlier)
+df.to_csv(out / "results.csv", index=False)
+plt.savefig(out / "chart.png", bbox_inches="tight")
