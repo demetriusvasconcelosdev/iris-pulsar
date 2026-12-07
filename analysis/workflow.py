@@ -1,5 +1,5 @@
-import numpy as np
 import pandas as pd
+
 from .domain import validate
 
 
@@ -15,9 +15,9 @@ def analyze(df, *, out, plt):
     )
     features = pd.get_dummies(features).astype(float)
     z = StandardScaler().fit_transform(features.fillna(features.median()))
-    from sklearn.mixture import GaussianMixture
     from sklearn.datasets import load_iris
     from sklearn.ensemble import IsolationForest
+    from sklearn.mixture import GaussianMixture
 
     iris = load_iris().data
     prob = GaussianMixture(3, random_state=42).fit(iris).predict_proba(iris)
