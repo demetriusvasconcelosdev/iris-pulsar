@@ -23,3 +23,15 @@ The CLI supplies input data, chart rendering and the output directory. The analy
 ## Verification
 
 Run `python -m unittest discover -s tests` and `python analyze.py` from the repository root.
+
+<!-- fluxo -->
+## Análise com dados de demonstração
+
+A mistura gaussiana gera probabilidades para as flores em `iris_membership.csv`. Em uma análise separada, a Isolation Forest sinaliza observações atípicas de pulsares. O gráfico mostra as duas primeiras medidas padronizadas.
+
+Execute `python analyze.py` sem argumentos para usar a amostra incluída ou gerada pelo projeto. A execução produz `output/chart.png` e grava o resumo em `output/summary.csv`.
+
+**1. Sinais atípicos no conjunto de pulsares**
+
+![Sinais atípicos no conjunto de pulsares](docs/fluxo/1.png)
+<!-- /fluxo -->
